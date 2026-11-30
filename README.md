@@ -38,7 +38,7 @@ Total: **11,380** lines of code across **76** files in the top 5 languages.
 
 ## Popularity
 
-- **Stars**: 25,630 · **Forks**: 985 · **Open issues**: 1,063 · **Contributors**: 281
+- **Stars**: 25,634 · **Forks**: 986 · **Open issues**: 1,063 · **Contributors**: 281
 
 ## Totals (cumulative)
 
@@ -48,12 +48,12 @@ Total: **11,380** lines of code across **76** files in the top 5 languages.
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-10-30 | 0 | 4 | 7 | 0 | 0 | 4 |
-| last60d | 2026-09-30 | 0 | 7 | 11 | 0 | 0 | 7 |
-| 90d | 2026-08-31 | 1 | 15 | 15 | 3 | 2 | 14 |
-| last180d | 2026-06-02 | 2 | 36 | 18 | 8 | 4 | 34 |
-| 360d | 2025-12-04 | 4 | 63 | 20 | 22 | 14 | 69 |
-| last720d | 2024-12-09 | 15 | 224 | 27 | 186 | 51 | 439 |
+| 30d | 2026-10-31 | 0 | 4 | 7 | 0 | 0 | 0 |
+| last60d | 2026-10-01 | 0 | 6 | 11 | 0 | 0 | 0 |
+| 90d | 2026-09-01 | 1 | 14 | 14 | 3 | 1 | 0 |
+| last180d | 2026-06-03 | 2 | 35 | 18 | 8 | 4 | 0 |
+| 360d | 2025-12-05 | 4 | 63 | 20 | 22 | 14 | 0 |
+| last720d | 2024-12-10 | 15 | 224 | 27 | 186 | 51 | 439 |
 
 ## Release assets
 
@@ -79,4 +79,4 @@ Install metadata for asdf lives in the [x-cmd/install](https://github.com/x-cmd/
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261129.yml` · 2026-11-29T07:06:05Z._
+_Snapshot: `data/card/261130.yml` · 2026-11-30T08:07:52Z._
