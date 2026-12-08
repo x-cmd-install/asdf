@@ -24,6 +24,16 @@ x install asdf
 | Zsh | 287 | 46 | 16 | 1 |
 | Python | 203 | 35 | 37 | 1 |
 
+## OpenSSF Scorecard 评分
+
+总评分: **4.7 / 10**
+
+评分最低的几项:
+
+- **Packaging** (-1/10) — packaging workflow not detected
+- **Code-Review** (1/10) — Found 3/17 approved changesets -- score normalized to 1
+- **Token-Permissions** (0/10) — detected GitHub workflow tokens with excessive permissions
+
 ## 源代码
 
 - **上游仓库**: <https://github.com/asdf-vm/asdf>
@@ -38,22 +48,22 @@ x install asdf
 
 ## 流行度
 
-- **Star**: 25,632 · **Fork**: 987 · **开放 issue**: 1,063 · **贡献者**: 280
+- **Star**: 25,633 · **Fork**: 988 · **开放 issue**: 1,063 · **贡献者**: 280
 
 ## 累计统计
 
-- **发布数**: 28 · **已合并 PR**: 906 · **开放 PR**: 29 · **已关闭 issue**: 935 · **开放 issue**: 128 · **提交数**: 2133
+- **发布数**: 28 · **已合并 PR**: 906 · **开放 PR**: 31 · **已关闭 issue**: 935 · **开放 issue**: 128 · **提交数**: 2133
 
 ## 最近活动
 
 | 时间窗口 | 起始 | 发布 | 已合并 PR | 开放 PR | 已关闭 issue | 开放 issue | 提交 |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-06 | 0 | 4 | 8 | 0 | 0 | 6 |
-| last60d | 2026-10-07 | 0 | 8 | 10 | 0 | 0 | 9 |
-| 90d | 2026-09-07 | 1 | 16 | 14 | 3 | 1 | 13 |
-| last180d | 2026-06-09 | 2 | 37 | 19 | 8 | 4 | 34 |
-| 360d | 2025-12-11 | 4 | 65 | 21 | 22 | 14 | 70 |
-| last720d | 2024-12-16 | 15 | 222 | 28 | 186 | 50 | 441 |
+| 30d | 2026-11-08 | 0 | 4 | 10 | 0 | 0 | 2 |
+| last60d | 2026-10-09 | 0 | 8 | 12 | 0 | 0 | 9 |
+| 90d | 2026-09-09 | 1 | 16 | 16 | 3 | 1 | 13 |
+| last180d | 2026-06-11 | 2 | 37 | 21 | 8 | 4 | 34 |
+| 360d | 2025-12-13 | 4 | 65 | 23 | 22 | 14 | 70 |
+| last720d | 2024-12-18 | 15 | 218 | 30 | 185 | 50 | 428 |
 
 ## Release 资产
 
@@ -79,4 +89,4 @@ asdf 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/install) 索
 
 本页面的数据（card / loc / scorecard / release）由 [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) 自动采集，每日重新生成。**安装行为**（版本选择、平台差异、依赖处理）的改进应提交到上游索引。
 
-_数据快照: `data/card/261206.yml` · 2026-12-06T07:13:09Z._
+_数据快照: `data/card/261208.yml` · 2026-12-08T10:47:59Z._

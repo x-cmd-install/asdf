@@ -24,6 +24,16 @@ Total: **11,380** lines of code across **76** files in the top 5 languages.
 | Zsh | 287 | 46 | 16 | 1 |
 | Python | 203 | 35 | 37 | 1 |
 
+## OpenSSF Scorecard
+
+Overall score: **4.7 / 10**
+
+Lowest-scoring checks:
+
+- **Packaging** (-1/10) — packaging workflow not detected
+- **Code-Review** (1/10) — Found 3/17 approved changesets -- score normalized to 1
+- **Token-Permissions** (0/10) — detected GitHub workflow tokens with excessive permissions
+
 ## Source
 
 - **Upstream**: <https://github.com/asdf-vm/asdf>
@@ -38,22 +48,22 @@ Total: **11,380** lines of code across **76** files in the top 5 languages.
 
 ## Popularity
 
-- **Stars**: 25,632 · **Forks**: 987 · **Open issues**: 1,063 · **Contributors**: 280
+- **Stars**: 25,633 · **Forks**: 988 · **Open issues**: 1,063 · **Contributors**: 280
 
 ## Totals (cumulative)
 
-- **Releases**: 28 · **Merged PRs**: 906 · **Open PRs**: 29 · **Closed issues**: 935 · **Open issues**: 128 · **Commits**: 2133
+- **Releases**: 28 · **Merged PRs**: 906 · **Open PRs**: 31 · **Closed issues**: 935 · **Open issues**: 128 · **Commits**: 2133
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-06 | 0 | 4 | 8 | 0 | 0 | 6 |
-| last60d | 2026-10-07 | 0 | 8 | 10 | 0 | 0 | 9 |
-| 90d | 2026-09-07 | 1 | 16 | 14 | 3 | 1 | 13 |
-| last180d | 2026-06-09 | 2 | 37 | 19 | 8 | 4 | 34 |
-| 360d | 2025-12-11 | 4 | 65 | 21 | 22 | 14 | 70 |
-| last720d | 2024-12-16 | 15 | 222 | 28 | 186 | 50 | 441 |
+| 30d | 2026-11-08 | 0 | 4 | 10 | 0 | 0 | 2 |
+| last60d | 2026-10-09 | 0 | 8 | 12 | 0 | 0 | 9 |
+| 90d | 2026-09-09 | 1 | 16 | 16 | 3 | 1 | 13 |
+| last180d | 2026-06-11 | 2 | 37 | 21 | 8 | 4 | 34 |
+| 360d | 2025-12-13 | 4 | 65 | 23 | 22 | 14 | 70 |
+| last720d | 2024-12-18 | 15 | 218 | 30 | 185 | 50 | 428 |
 
 ## Release assets
 
@@ -79,4 +89,4 @@ Install metadata for asdf lives in the [x-cmd/install](https://github.com/x-cmd/
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261206.yml` · 2026-12-06T07:13:09Z._
+_Snapshot: `data/card/261208.yml` · 2026-12-08T10:47:59Z._
