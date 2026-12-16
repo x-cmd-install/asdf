@@ -48,7 +48,7 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 25,644 · **Forks**: 991 · **Open issues**: 1,064 · **Contributors**: 280
+- **Stars**: 25,647 · **Forks**: 991 · **Open issues**: 1,064 · **Contributors**: 280
 
 ## Totals (cumulative)
 
@@ -58,12 +58,12 @@ Lowest-scoring checks:
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-15 | 0 | 1 | 12 | 0 | 1 | 2 |
-| last60d | 2026-10-16 | 0 | 6 | 15 | 0 | 1 | 6 |
-| 90d | 2026-09-16 | 1 | 16 | 18 | 2 | 2 | 13 |
-| last180d | 2026-06-18 | 2 | 37 | 24 | 7 | 5 | 34 |
-| 360d | 2025-12-20 | 4 | 64 | 26 | 21 | 15 | 69 |
-| last720d | 2024-12-25 | 14 | 211 | 33 | 182 | 51 | 246 |
+| 30d | 2026-11-16 | 0 | 1 | 10 | 0 | 1 | 2 |
+| last60d | 2026-10-17 | 0 | 6 | 15 | 0 | 1 | 6 |
+| 90d | 2026-09-17 | 1 | 16 | 18 | 2 | 2 | 13 |
+| last180d | 2026-06-19 | 2 | 37 | 24 | 7 | 5 | 34 |
+| 360d | 2025-12-21 | 4 | 64 | 26 | 21 | 15 | 69 |
+| last720d | 2024-12-26 | 14 | 211 | 33 | 182 | 51 | 246 |
 
 ## Release assets
 
@@ -89,4 +89,4 @@ Install metadata for asdf lives in the [x-cmd/install](https://github.com/x-cmd/
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261215.yml` · 2026-12-15T19:24:19Z._
+_Snapshot: `data/card/261216.yml` · 2026-12-16T12:17:55Z._
