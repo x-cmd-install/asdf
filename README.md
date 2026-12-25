@@ -14,11 +14,11 @@ x install asdf
 
 ## Code insight
 
-Total: **11,481** lines of code across **76** files in the top 5 languages.
+Total: **11,544** lines of code across **76** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Go | 7,769 | 549 | 1,752 | 44 |
+| Go | 7,832 | 554 | 1,763 | 44 |
 | Json | 2,573 | 0 | 0 | 3 |
 | Bash | 536 | 107 | 109 | 27 |
 | Zsh | 287 | 46 | 16 | 1 |
@@ -42,43 +42,43 @@ Lowest-scoring checks:
 
 ## Release
 
-- **Latest**: `v0.20.2` (2026-09-22)
+- **Latest**: `v0.20.3` (2026-12-24)
 - **Last commit**: 2026-12-24
 - **Assets in release**: 10
 
 ## Popularity
 
-- **Stars**: 25,691 · **Forks**: 996 · **Open issues**: 1,067 · **Contributors**: 281
+- **Stars**: 25,705 · **Forks**: 985 · **Open issues**: 1,067 · **Contributors**: 282
 
 ## Totals (cumulative)
 
-- **Releases**: 28 · **Merged PRs**: 909 · **Open PRs**: 40 · **Closed issues**: 936 · **Open issues**: 131 · **Commits**: 2136
+- **Releases**: 29 · **Merged PRs**: 913 · **Open PRs**: 36 · **Closed issues**: 937 · **Open issues**: 130 · **Commits**: 2140
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-24 | 0 | 4 | 14 | 1 | 3 | 5 |
-| last60d | 2026-10-25 | 0 | 9 | 20 | 1 | 3 | 9 |
-| 90d | 2026-09-25 | 0 | 12 | 24 | 1 | 3 | 12 |
-| last180d | 2026-06-27 | 2 | 38 | 31 | 8 | 7 | 37 |
-| 360d | 2025-12-29 | 4 | 67 | 32 | 20 | 16 | 72 |
-| last720d | 2025-01-03 | 14 | 208 | 39 | 181 | 53 | 244 |
+| 30d | 2026-11-25 | 1 | 8 | 11 | 1 | 3 | 9 |
+| last60d | 2026-10-26 | 1 | 13 | 17 | 1 | 3 | 13 |
+| 90d | 2026-09-26 | 1 | 16 | 20 | 1 | 3 | 16 |
+| last180d | 2026-06-28 | 3 | 42 | 27 | 8 | 7 | 41 |
+| 360d | 2025-12-30 | 5 | 71 | 28 | 19 | 16 | 76 |
+| last720d | 2025-01-04 | 15 | 212 | 35 | 181 | 53 | 248 |
 
 ## Release assets
 
 | Asset | Size | Target |
 |-------|-----:|--------|
-| [asdf-v0.20.2-darwin-amd64.tar.gz](https://github.com/asdf-vm/asdf/releases/download/v0.20.2/asdf-v0.20.2-darwin-amd64.tar.gz) | 1.8 MiB | `native/darwin/x64` |
-| [asdf-v0.20.2-darwin-amd64.tar.gz.md5](https://github.com/asdf-vm/asdf/releases/download/v0.20.2/asdf-v0.20.2-darwin-amd64.tar.gz.md5) | 33 B | `native/darwin/x64` |
-| [asdf-v0.20.2-darwin-arm64.tar.gz](https://github.com/asdf-vm/asdf/releases/download/v0.20.2/asdf-v0.20.2-darwin-arm64.tar.gz) | 1.6 MiB | `native/darwin/arm64` |
-| [asdf-v0.20.2-darwin-arm64.tar.gz.md5](https://github.com/asdf-vm/asdf/releases/download/v0.20.2/asdf-v0.20.2-darwin-arm64.tar.gz.md5) | 33 B | `native/darwin/arm64` |
-| [asdf-v0.20.2-linux-386.tar.gz](https://github.com/asdf-vm/asdf/releases/download/v0.20.2/asdf-v0.20.2-linux-386.tar.gz) | 1.6 MiB | `native/unknown` |
-| [asdf-v0.20.2-linux-386.tar.gz.md5](https://github.com/asdf-vm/asdf/releases/download/v0.20.2/asdf-v0.20.2-linux-386.tar.gz.md5) | 33 B | `other` |
-| [asdf-v0.20.2-linux-amd64.tar.gz](https://github.com/asdf-vm/asdf/releases/download/v0.20.2/asdf-v0.20.2-linux-amd64.tar.gz) | 1.7 MiB | `native/linux/x64` |
-| [asdf-v0.20.2-linux-amd64.tar.gz.md5](https://github.com/asdf-vm/asdf/releases/download/v0.20.2/asdf-v0.20.2-linux-amd64.tar.gz.md5) | 33 B | `native/linux/x64` |
-| [asdf-v0.20.2-linux-arm64.tar.gz](https://github.com/asdf-vm/asdf/releases/download/v0.20.2/asdf-v0.20.2-linux-arm64.tar.gz) | 1.6 MiB | `native/linux/arm64` |
-| [asdf-v0.20.2-linux-arm64.tar.gz.md5](https://github.com/asdf-vm/asdf/releases/download/v0.20.2/asdf-v0.20.2-linux-arm64.tar.gz.md5) | 33 B | `native/linux/arm64` |
+| [asdf-v0.20.3-darwin-amd64.tar.gz](https://github.com/asdf-vm/asdf/releases/download/v0.20.3/asdf-v0.20.3-darwin-amd64.tar.gz) | 1.8 MiB | `native/darwin/x64` |
+| [asdf-v0.20.3-darwin-amd64.tar.gz.md5](https://github.com/asdf-vm/asdf/releases/download/v0.20.3/asdf-v0.20.3-darwin-amd64.tar.gz.md5) | 33 B | `native/darwin/x64` |
+| [asdf-v0.20.3-darwin-arm64.tar.gz](https://github.com/asdf-vm/asdf/releases/download/v0.20.3/asdf-v0.20.3-darwin-arm64.tar.gz) | 1.6 MiB | `native/darwin/arm64` |
+| [asdf-v0.20.3-darwin-arm64.tar.gz.md5](https://github.com/asdf-vm/asdf/releases/download/v0.20.3/asdf-v0.20.3-darwin-arm64.tar.gz.md5) | 33 B | `native/darwin/arm64` |
+| [asdf-v0.20.3-linux-386.tar.gz](https://github.com/asdf-vm/asdf/releases/download/v0.20.3/asdf-v0.20.3-linux-386.tar.gz) | 1.6 MiB | `native/unknown` |
+| [asdf-v0.20.3-linux-386.tar.gz.md5](https://github.com/asdf-vm/asdf/releases/download/v0.20.3/asdf-v0.20.3-linux-386.tar.gz.md5) | 33 B | `other` |
+| [asdf-v0.20.3-linux-amd64.tar.gz](https://github.com/asdf-vm/asdf/releases/download/v0.20.3/asdf-v0.20.3-linux-amd64.tar.gz) | 1.7 MiB | `native/linux/x64` |
+| [asdf-v0.20.3-linux-amd64.tar.gz.md5](https://github.com/asdf-vm/asdf/releases/download/v0.20.3/asdf-v0.20.3-linux-amd64.tar.gz.md5) | 33 B | `native/linux/x64` |
+| [asdf-v0.20.3-linux-arm64.tar.gz](https://github.com/asdf-vm/asdf/releases/download/v0.20.3/asdf-v0.20.3-linux-arm64.tar.gz) | 1.6 MiB | `native/linux/arm64` |
+| [asdf-v0.20.3-linux-arm64.tar.gz.md5](https://github.com/asdf-vm/asdf/releases/download/v0.20.3/asdf-v0.20.3-linux-arm64.tar.gz.md5) | 33 B | `native/linux/arm64` |
 
 ## Improve this data
 
@@ -89,4 +89,4 @@ Install metadata for asdf lives in the [x-cmd/install](https://github.com/x-cmd/
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261224.yml` · 2026-12-24T05:51:06Z._
+_Snapshot: `data/card/261225.yml` · 2026-12-25T05:42:02Z._
