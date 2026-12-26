@@ -67,7 +67,7 @@
       "state": "uploaded",
       "size": 1841294,
       "digest": "sha256:a9bfb613735e9f08fe046b82355de53342ee52d0505d29eef2d575809eb28444",
-      "download_count": 8,
+      "download_count": 16,
       "created_at": "2026-12-24T15:03:13Z",
       "updated_at": "2026-12-24T15:03:16Z",
       "browser_download_url": "https://github.com/asdf-vm/asdf/releases/download/v0.20.3/asdf-v0.20.3-darwin-amd64.tar.gz"
@@ -103,7 +103,7 @@
       "state": "uploaded",
       "size": 33,
       "digest": "sha256:550aa60bb3125c70ad97c0b0363df42d7ce4d6717f04c67089b7d5593b3ae34a",
-      "download_count": 5,
+      "download_count": 8,
       "created_at": "2026-12-24T15:03:16Z",
       "updated_at": "2026-12-24T15:03:17Z",
       "browser_download_url": "https://github.com/asdf-vm/asdf/releases/download/v0.20.3/asdf-v0.20.3-darwin-amd64.tar.gz.md5"
@@ -139,7 +139,7 @@
       "state": "uploaded",
       "size": 1696852,
       "digest": "sha256:240c412e2d7ffa72da0f87a598c91de22abf6c0a9640c6427530653f55474a0c",
-      "download_count": 42,
+      "download_count": 92,
       "created_at": "2026-12-24T15:03:15Z",
       "updated_at": "2026-12-24T15:03:16Z",
       "browser_download_url": "https://github.com/asdf-vm/asdf/releases/download/v0.20.3/asdf-v0.20.3-darwin-arm64.tar.gz"
@@ -175,7 +175,7 @@
       "state": "uploaded",
       "size": 33,
       "digest": "sha256:5bff54ea3f7b1283684ac165a76bee6941428fe3c9d7793d2d36cfeb52a5880d",
-      "download_count": 5,
+      "download_count": 8,
       "created_at": "2026-12-24T15:03:17Z",
       "updated_at": "2026-12-24T15:03:17Z",
       "browser_download_url": "https://github.com/asdf-vm/asdf/releases/download/v0.20.3/asdf-v0.20.3-darwin-arm64.tar.gz.md5"
@@ -211,7 +211,7 @@
       "state": "uploaded",
       "size": 1710760,
       "digest": "sha256:41ed7637bf4baf4016b20f28ef82f46a64d4bf626a61b253c2f812f207950c29",
-      "download_count": 7,
+      "download_count": 13,
       "created_at": "2026-12-24T15:03:11Z",
       "updated_at": "2026-12-24T15:03:12Z",
       "browser_download_url": "https://github.com/asdf-vm/asdf/releases/download/v0.20.3/asdf-v0.20.3-linux-386.tar.gz"
@@ -247,7 +247,7 @@
       "state": "uploaded",
       "size": 33,
       "digest": "sha256:1b0f1317669ca1e0a2c17187d5eb2ac0d45036bac9f3761b337a60b2a6539b78",
-      "download_count": 5,
+      "download_count": 8,
       "created_at": "2026-12-24T15:03:13Z",
       "updated_at": "2026-12-24T15:03:13Z",
       "browser_download_url": "https://github.com/asdf-vm/asdf/releases/download/v0.20.3/asdf-v0.20.3-linux-386.tar.gz.md5"
@@ -283,7 +283,7 @@
       "state": "uploaded",
       "size": 1813633,
       "digest": "sha256:25b1521a800d1f6b4428666e17bea39e6f6775823b0713695a884b0589ccab13",
-      "download_count": 4305,
+      "download_count": 8218,
       "created_at": "2026-12-24T15:03:14Z",
       "updated_at": "2026-12-24T15:03:15Z",
       "browser_download_url": "https://github.com/asdf-vm/asdf/releases/download/v0.20.3/asdf-v0.20.3-linux-amd64.tar.gz"
@@ -319,7 +319,7 @@
       "state": "uploaded",
       "size": 33,
       "digest": "sha256:1d1e18479980e36e069889b58e6348f79438175fdbb827c9b81370f215256e15",
-      "download_count": 22,
+      "download_count": 63,
       "created_at": "2026-12-24T15:03:15Z",
       "updated_at": "2026-12-24T15:03:16Z",
       "browser_download_url": "https://github.com/asdf-vm/asdf/releases/download/v0.20.3/asdf-v0.20.3-linux-amd64.tar.gz.md5"
@@ -355,7 +355,7 @@
       "state": "uploaded",
       "size": 1634075,
       "digest": "sha256:afb98cf77bdf44742f8b59690b01e60c41111d58176e67eb683c9ed87dcd95ca",
-      "download_count": 545,
+      "download_count": 923,
       "created_at": "2026-12-24T15:03:19Z",
       "updated_at": "2026-12-24T15:03:20Z",
       "browser_download_url": "https://github.com/asdf-vm/asdf/releases/download/v0.20.3/asdf-v0.20.3-linux-arm64.tar.gz"
@@ -391,7 +391,7 @@
       "state": "uploaded",
       "size": 33,
       "digest": "sha256:5358e6cd41787d06f0b56142afb4d3ef0beb4116b662389ca9a3a04b9ed9c016",
-      "download_count": 7,
+      "download_count": 17,
       "created_at": "2026-12-24T15:03:20Z",
       "updated_at": "2026-12-24T15:03:21Z",
       "browser_download_url": "https://github.com/asdf-vm/asdf/releases/download/v0.20.3/asdf-v0.20.3-linux-arm64.tar.gz.md5"
