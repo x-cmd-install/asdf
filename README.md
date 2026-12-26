@@ -14,11 +14,11 @@ x install asdf
 
 ## Code insight
 
-Total: **11,544** lines of code across **76** files in the top 5 languages.
+Total: **11,543** lines of code across **76** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Go | 7,832 | 554 | 1,763 | 44 |
+| Go | 7,831 | 554 | 1,764 | 44 |
 | Json | 2,573 | 0 | 0 | 3 |
 | Bash | 536 | 107 | 109 | 27 |
 | Zsh | 287 | 46 | 16 | 1 |
@@ -43,27 +43,27 @@ Lowest-scoring checks:
 ## Release
 
 - **Latest**: `v0.20.3` (2026-12-24)
-- **Last commit**: 2026-12-24
+- **Last commit**: 2026-12-26
 - **Assets in release**: 10
 
 ## Popularity
 
-- **Stars**: 25,705 · **Forks**: 985 · **Open issues**: 1,067 · **Contributors**: 282
+- **Stars**: 25,717 · **Forks**: 985 · **Open issues**: 1,067 · **Contributors**: 282
 
 ## Totals (cumulative)
 
-- **Releases**: 29 · **Merged PRs**: 913 · **Open PRs**: 36 · **Closed issues**: 937 · **Open issues**: 130 · **Commits**: 2140
+- **Releases**: 29 · **Merged PRs**: 914 · **Open PRs**: 36 · **Closed issues**: 938 · **Open issues**: 129 · **Commits**: 2141
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-25 | 1 | 8 | 11 | 1 | 3 | 9 |
-| last60d | 2026-10-26 | 1 | 13 | 17 | 1 | 3 | 13 |
-| 90d | 2026-09-26 | 1 | 16 | 20 | 1 | 3 | 16 |
-| last180d | 2026-06-28 | 3 | 42 | 27 | 8 | 7 | 41 |
-| 360d | 2025-12-30 | 5 | 71 | 28 | 19 | 16 | 76 |
-| last720d | 2025-01-04 | 15 | 212 | 35 | 181 | 53 | 248 |
+| 30d | 2026-11-26 | 1 | 8 | 12 | 1 | 3 | 10 |
+| last60d | 2026-10-27 | 1 | 13 | 18 | 1 | 3 | 14 |
+| 90d | 2026-09-27 | 1 | 16 | 21 | 1 | 3 | 17 |
+| last180d | 2026-06-29 | 3 | 42 | 27 | 8 | 7 | 42 |
+| 360d | 2025-12-31 | 5 | 72 | 28 | 19 | 15 | 77 |
+| last720d | 2025-01-05 | 15 | 213 | 35 | 182 | 52 | 249 |
 
 ## Release assets
 
@@ -89,4 +89,4 @@ Install metadata for asdf lives in the [x-cmd/install](https://github.com/x-cmd/
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261225.yml` · 2026-12-25T05:42:02Z._
+_Snapshot: `data/card/261226.yml` · 2026-12-26T05:37:36Z._
