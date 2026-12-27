@@ -14,11 +14,11 @@ x install asdf
 
 ## Code insight
 
-Total: **11,543** lines of code across **76** files in the top 5 languages.
+Total: **11,597** lines of code across **77** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Go | 7,831 | 554 | 1,764 | 44 |
+| Go | 7,885 | 554 | 1,783 | 45 |
 | Json | 2,573 | 0 | 0 | 3 |
 | Bash | 536 | 107 | 109 | 27 |
 | Zsh | 287 | 46 | 16 | 1 |
@@ -48,22 +48,22 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 25,717 · **Forks**: 985 · **Open issues**: 1,067 · **Contributors**: 282
+- **Stars**: 25,733 · **Forks**: 987 · **Open issues**: 1,067 · **Contributors**: 283
 
 ## Totals (cumulative)
 
-- **Releases**: 29 · **Merged PRs**: 914 · **Open PRs**: 36 · **Closed issues**: 938 · **Open issues**: 129 · **Commits**: 2141
+- **Releases**: 29 · **Merged PRs**: 916 · **Open PRs**: 37 · **Closed issues**: 939 · **Open issues**: 128 · **Commits**: 2143
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-26 | 1 | 8 | 12 | 1 | 3 | 10 |
-| last60d | 2026-10-27 | 1 | 13 | 18 | 1 | 3 | 14 |
-| 90d | 2026-09-27 | 1 | 16 | 21 | 1 | 3 | 17 |
-| last180d | 2026-06-29 | 3 | 42 | 27 | 8 | 7 | 42 |
-| 360d | 2025-12-31 | 5 | 72 | 28 | 19 | 15 | 77 |
-| last720d | 2025-01-05 | 15 | 213 | 35 | 182 | 52 | 249 |
+| 30d | 2026-11-27 | 1 | 10 | 13 | 2 | 2 | 10 |
+| last60d | 2026-10-28 | 1 | 15 | 19 | 2 | 2 | 16 |
+| 90d | 2026-09-28 | 1 | 18 | 22 | 2 | 2 | 19 |
+| last180d | 2026-06-30 | 3 | 44 | 28 | 9 | 6 | 39 |
+| 360d | 2026-01-01 | 5 | 72 | 29 | 20 | 14 | 75 |
+| last720d | 2025-01-06 | 15 | 215 | 36 | 183 | 51 | 251 |
 
 ## Release assets
 
@@ -89,4 +89,4 @@ Install metadata for asdf lives in the [x-cmd/install](https://github.com/x-cmd/
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261226.yml` · 2026-12-26T05:37:36Z._
+_Snapshot: `data/card/261227.yml` · 2026-12-27T05:28:19Z._
