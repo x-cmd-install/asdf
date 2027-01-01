@@ -26,12 +26,12 @@ x install asdf
 
 ## OpenSSF Scorecard 评分
 
-总评分: **4.7 / 10**
+总评分: **4.9 / 10**
 
 评分最低的几项:
 
+- **Code-Review** (3/10) — Found 8/22 approved changesets -- score normalized to 3
 - **Packaging** (-1/10) — packaging workflow not detected
-- **Code-Review** (1/10) — Found 3/17 approved changesets -- score normalized to 1
 - **Token-Permissions** (0/10) — detected GitHub workflow tokens with excessive permissions
 
 ## 源代码
@@ -48,22 +48,22 @@ x install asdf
 
 ## 流行度
 
-- **Star**: 25,779 · **Fork**: 996 · **开放 issue**: 1,069 · **贡献者**: 283
+- **Star**: 25,796 · **Fork**: 997 · **开放 issue**: 1,070 · **贡献者**: 283
 
 ## 累计统计
 
-- **发布数**: 29 · **已合并 PR**: 917 · **开放 PR**: 46 · **已关闭 issue**: 939 · **开放 issue**: 130 · **提交数**: 2144
+- **发布数**: 29 · **已合并 PR**: 917 · **开放 PR**: 49 · **已关闭 issue**: 939 · **开放 issue**: 131 · **提交数**: 2144
 
 ## 最近活动
 
 | 时间窗口 | 起始 | 发布 | 已合并 PR | 开放 PR | 已关闭 issue | 开放 issue | 提交 |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-12-01 | 1 | 10 | 22 | 2 | 4 | 11 |
-| last60d | 2026-11-01 | 1 | 15 | 28 | 2 | 4 | 17 |
-| 90d | 2026-10-02 | 1 | 18 | 31 | 2 | 4 | 20 |
-| last180d | 2026-07-04 | 3 | 43 | 37 | 8 | 8 | 40 |
-| 360d | 2026-01-05 | 5 | 73 | 38 | 19 | 15 | 76 |
-| last720d | 2025-01-10 | 15 | 216 | 45 | 180 | 51 | 252 |
+| 30d | 2026-12-02 | 1 | 10 | 25 | 2 | 5 | 11 |
+| last60d | 2026-11-02 | 1 | 15 | 31 | 2 | 5 | 17 |
+| 90d | 2026-10-03 | 1 | 18 | 34 | 2 | 5 | 20 |
+| last180d | 2026-07-05 | 3 | 43 | 40 | 8 | 9 | 40 |
+| 360d | 2026-01-06 | 5 | 73 | 41 | 19 | 16 | 76 |
+| last720d | 2025-01-11 | 15 | 216 | 48 | 180 | 52 | 252 |
 
 ## Release 资产
 
@@ -89,4 +89,4 @@ asdf 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/install) 索
 
 本页面的数据（card / loc / scorecard / release）由 [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) 自动采集，每日重新生成。**安装行为**（版本选择、平台差异、依赖处理）的改进应提交到上游索引。
 
-_数据快照: `data/card/261231.yml` · 2026-12-31T05:59:34Z._
+_数据快照: `data/card/270101.yml` · 2027-01-01T06:30:55Z._
